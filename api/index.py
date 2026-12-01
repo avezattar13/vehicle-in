@@ -116,7 +116,7 @@ def get_vehicle_info(reg_no: str) -> dict:
         except Exception as e:
             last_err = e
             continue
-    return {"success": False, "error": str(last_err), "developer": "abbas"}
+    return {"success": False, "error": str(last_err), "developer": "Avez"}
 
 
 # Vercel Serverless Handler
