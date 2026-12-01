@@ -78,7 +78,7 @@ def get_vehicle_info(reg_no: str) -> dict:
             if data.get("make") or data.get("chassis_number") or data.get("registration_number"):
                 return {
                     "success": True,
-                    "developer": "abbas",
+                    "developer": "Avez",
                     "data": {
                         "registration_number": data.get("registration_number"),
                         "vehicle_type": data.get("vehicle_type"),
